@@ -78,7 +78,7 @@ Place your `credentials.json` file in the same directory and run on your termina
 
 * It will automatically generate new `token.yaml` file in your directory
 
-* Copy the `_credentials.json_` and `_token.yaml_` file path and pass it for the google client project.
+* Copy the `credentials.json` and `token.yaml` file path and pass it for the google client project.
 
 * Pass `default` as your `customer_id` in your project
 
