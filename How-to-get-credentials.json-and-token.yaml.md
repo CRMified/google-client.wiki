@@ -8,11 +8,10 @@ go to **[Google API Ruby](https://developers.google.com/admin-sdk/directory/v1/q
 * Select + Create a new project.
 * Enter your Application name
 * Download the configuration file.
-* Move the downloaded file to your working directory and ensure it is named `_credentials.json_`.
+* Move the downloaded file to your current directory and ensure it is named `credentials.json`.
 
 **Install the google client library**
 
-Run the following command to install the library :
 `gem install google-api-client -v '~> 0.8'`
 
 ***
