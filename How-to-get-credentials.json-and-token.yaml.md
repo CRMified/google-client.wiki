@@ -16,7 +16,9 @@ go to **[Google API Ruby](https://developers.google.com/admin-sdk/directory/v1/q
 
 ***
 
-**To generate the token file copy this code** `generate_token.rb`
+**To generate the token file**
+
+Create a new file `generate_token.rb` and copy the below code in it.
 
 ```
 require 'google/apis/admin_directory_v1'
